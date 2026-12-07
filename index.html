@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>昇腾 AI 软件栈自学手册</title>
+  <meta name="description" content="ascend-handbook · 从零到读懂 vLLM/SGLang/TileLang/CANN">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root { --theme-color: #1677ff; }
+    .sidebar .app-name-link { font-weight: 700; }
+    .markdown-section img { max-width: 100%; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section code { border-radius: 6px; }
+    /* 顶部提示只读横幅（可删） */
+    .announce { background:#eef5ff;color:#1a4f9c;padding:8px 16px;font-size:13px;border-bottom:1px solid #d6e6ff;}
+  </style>
+</head>
+<body>
+  <div id="app">加载中…</div>
+  <script>
+    window.$docsify = {
+      name: '昇腾 AI 软件栈自学手册',
+      repo: 'AdrianAndroid/ascend-handbook',
+      homepage: 'README.md',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      coverpage: true,
+      onlyCover: false,
+      executeScript: true,
+      copyCode: { buttonText: '复制', errorText: '复制失败' },
+      search: {
+        placeholder: '搜索术语 / 模块 / 项目',
+        noData: '没有结果',
+        paths: 'auto',
+        maxAge: 86400000
+      },
+      pagination: { previousText: '上一章', nextText: '下一章', crossChapter: true },
+      // 站内 md 链接统一按仓库根解析
+      relativePath: false,
+      themeColor: '#1677ff',
+      plugins: []
+    };
+  </script>
+  <!-- Docsify 核心 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <!-- 搜索 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <!-- 复制代码 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code@2"></script>
+  <!-- 上一章/下一章 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  <!-- 代码高亮（Python/Bash/C/C++） -->
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-python.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-c.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-cpp.min.js"></script>
+</body>
+</html>
