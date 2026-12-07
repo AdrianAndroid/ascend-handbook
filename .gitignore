@@ -1,0 +1,11 @@
+# 本地 agent / 工具配置，不入库
+.myflicker/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
